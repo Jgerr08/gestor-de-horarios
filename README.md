@@ -11,6 +11,7 @@ Este programa es un gestor de horarios diseñado para ayudar a los estudiantes c
 ## Funcionamiento del programa
 
 El programa tiene un menú que permite seleccionar 5 opciones:
+
 0. Salir del programa
 1. Permite al usuario registrar materias mientras él lo desee, indicando el día y la hora correspondiente como entrada. En el proceso de agregar cada materia, el programa toma en cuenta las materias ya existentes y las compara con las propuestas por el usuario para encontrar posibles empalmes. Si este es el caso, el programa le avisa al usuario de esta situación, no agrega la materia y le pregunta si desea continuar agregando. Al final, muestra el horario ordenado de forma correcta desplegando todas las materias guardadas para que el usuario pueda consultar su horario.
 2. Permite al usuario cargar un archivo de horario para que lo pueda visualizar y modificar posteriormente. Se verifica que exista en la ruta de la carpeta del programa y se carga a la matriz de horario.
@@ -37,10 +38,10 @@ python3 gestor_de_horarios.py
 ```
 El repositorio incluye el archivo `ejemplo.txt` como ejemplo, para probar la opción 2.
 
-# Correcciones
+## Correcciones
 Durante el semestre, recibí diversas recomendaciones en los avances del proyecto por parte de los becarios. A continuación se describen los cambios realizados.
 
-## Corrección 1
+### Corrección 1
 Sub-Competencia: Usa la forma más apropiada al problema para guardar los datos (matrices) (avance 7).
 
 Error original: Las materias se imprimían en el orden en que se iban registrando por lo que al mostrarlas el horario salía desordenado y difícil de leer.
@@ -69,7 +70,7 @@ Líneas de código donde se ve la corrección:
 
 164 a 178 `mostrar_horario_enumerado`
 
-## Corrección 2
+### Corrección 2
 
 Sub-Competencia: Manipula cadenas de forma útil (para validación, presentación y búsqueda) (avance 8)
 
@@ -83,7 +84,7 @@ Líneas de código donde se ve la corrección:
 
 241 a 257
 
-## Corrección 3
+### Corrección 3
 Sub-Competencia:  Manipula cadenas de forma útil (para validación, presentación y búsqueda) (avance 8)
 
 Error original: Como tal esto no me lo marcaron como error, pero yo noté que al mostrar las materias cuando usaba el carácter tab `\t` había mucha inconsistencia en el alineado del texto de la tabla.
@@ -118,7 +119,7 @@ Líneas de código donde se ve la corrección:
 166 a 176 `mostrar_horario_enumerado(horario)`
 
 
-# Referencias
+## Referencias
 Garzón & Gil (2018). Gestión del tiempo en alumnado universitario con diferentes niveles de rendimiento académico. https://www.redalyc.org/journal/298/29858802008/html/
 
 Python Software Foundation. (2026). os.path.exists(). Python 3.15.2 documentation. https://docs.python.org/3/library/os.path.html#os.path.exists
