@@ -350,6 +350,7 @@ while continuar:
             agregar = respuesta == 1
 
         # Se pide el nombre del archivo, se guarda el horario y se muestra
+        print("Si quieres sobrescribir un archivo, escribe el mismo nombre.")
         nombre = input("¿Con que nombre lo deseas guardar? (sin extension): ")
         nombre = nombre.replace(".txt", "")
         print("Detalles de tu horario:")
