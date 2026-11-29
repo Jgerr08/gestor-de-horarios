@@ -198,7 +198,7 @@ def obtener_total_horas(horario):
 
 def existe_archivo(nombre):
     """
-    (uso de funciones, rutas)
+    (uso de funciones, rutas, bibliotecas)
     recibe: el nombre del archivo
     verifica si el archivo existe en la
     carpeta donde se ejecuta el programa
